@@ -1,5 +1,5 @@
 /**
- * TripQuest: storage tests.
+ * WayFold: storage tests.
  *
  * Saving, loading, backups, quota errors, and the storage key convention.
  */
@@ -90,7 +90,7 @@ test("backup size limits are enforced before parsing", () => {
   assert.throws(() => parseBackup(" ".repeat(30000001)), /smaller than/);
 });
 
-test("reset touches only TripQuest workspace keys", () => {
+test("reset touches only WayFold workspace keys", () => {
   const store = new MemoryStorage();
   store.setItem("other-project", "keep");
   store.setItem(STORAGE_KEY, "x");
@@ -101,7 +101,7 @@ test("reset touches only TripQuest workspace keys", () => {
 
 test("storage keys follow name:key:version and the early theme script uses the same key", () => {
   const keys = [...Object.values(STORAGE_KEYS), userWorkspaceKey("guest")];
-  for (const key of keys) assert.match(key, /^tripquest:.+:v1$/);
+  for (const key of keys) assert.match(key, /^wayfold:.+:v1$/);
   assert.equal(new Set(keys).size, keys.length);
   assert.ok(
     readFileSync("index.html", "utf8").includes(`"${STORAGE_KEYS.theme}"`),

@@ -1,5 +1,5 @@
 /**
- * TripQuest: destination search.
+ * WayFold: destination search.
  *
  * Search-as-you-type for cities in the route dialog. A new keystroke cancels the previous request.
  */

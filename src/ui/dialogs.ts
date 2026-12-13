@@ -1,5 +1,5 @@
 /**
- * TripQuest: dialogs.
+ * WayFold: dialogs.
  *
  * Native <dialog> helpers with focus return, plus the trip, activity, and profile forms.
  */

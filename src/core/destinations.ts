@@ -1,5 +1,5 @@
 /**
- * TripQuest: destinations.
+ * WayFold: destinations.
  *
  * The curated destinations with their cover photos, and the sample Lisbon trip a new workspace
  * starts with.

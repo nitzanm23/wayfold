@@ -1,5 +1,5 @@
 /**
- * TripQuest: workspace storage.
+ * WayFold: workspace storage.
  *
  * Loads, validates, and saves the workspace, and parses backups. Invalid saved data blocks
  * automatic writes instead of being overwritten.

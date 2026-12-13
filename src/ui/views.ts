@@ -1,5 +1,5 @@
 /**
- * TripQuest: main views.
+ * WayFold: main views.
  *
  * Renders the workspace: sidebar, top bar, trip hero, itinerary, budget, packing, notes, trip
  * grid, and discover. Every user value is escaped before it enters the HTML.
@@ -98,7 +98,7 @@ export function renderWorkspace(s: ViewState): string {
       ${mobile && !s.mobileMenu ? "inert" : ""}
       ${mobile && s.mobileMenu ? 'role="dialog" aria-modal="true" aria-label="Navigation"' : ""}
     >
-      <a class="brand" href="#" data-action="trips" aria-label="TripQuest home"
+      <a class="brand" href="#" data-action="trips" aria-label="WayFold home"
         ><span class="brand-full" aria-hidden="true"></span></a
       ><button
         class="mobile-close icon-button"
@@ -233,7 +233,7 @@ export function renderWorkspace(s: ViewState): string {
             <div>
               <p>Travel planner · Portfolio demonstration</p>
               <p>
-                &copy; ${new Date().getFullYear()} TripQuest. Built by
+                &copy; ${new Date().getFullYear()} WayFold. Built by
                 <a
                   class="footer-credit"
                   href="https://nm-dev.com"

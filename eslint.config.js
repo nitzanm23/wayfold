@@ -1,5 +1,5 @@
 /**
- * TripQuest: ESLint config.
+ * WayFold: ESLint config.
  *
  * Recommended JavaScript and TypeScript rules, with Prettier handling formatting.
  */

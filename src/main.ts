@@ -1,5 +1,5 @@
 /**
- * TripQuest: entry point.
+ * WayFold: entry point.
  *
  * Loads the font and styles and starts the app.
  */

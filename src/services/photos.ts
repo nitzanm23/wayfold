@@ -1,5 +1,5 @@
 /**
- * TripQuest: personal covers.
+ * WayFold: personal covers.
  *
  * Uploaded cover photos in IndexedDB: decoded, resized to WebP, stored per owner, and included in
  * backups.
@@ -8,7 +8,7 @@
 import { z } from "zod";
 
 // --- Database ---
-const DB = "tripquest-photos";
+const DB = "wayfold-photos";
 
 const STORE = "covers";
 

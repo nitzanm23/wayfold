@@ -1,5 +1,5 @@
 /**
- * TripQuest: travel tools.
+ * WayFold: travel tools.
  *
  * Route stops, paid expenses, reordering activities (drag and drop, or the up and down buttons),
  * moving them between days, and personal covers.

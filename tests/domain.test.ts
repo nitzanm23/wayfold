@@ -1,5 +1,5 @@
 /**
- * TripQuest: domain tests.
+ * WayFold: domain tests.
  *
  * Dates, budgets, schema defaults and limits, and duplicate ids.
  */

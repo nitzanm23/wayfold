@@ -1,5 +1,5 @@
 /**
- * TripQuest: data models.
+ * WayFold: data models.
  *
  * Zod schemas and pure functions for trips, days, activities, routes, expenses, packing, and the
  * workspace. Everything loaded from storage or a backup is validated here before the app uses it.

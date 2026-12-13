@@ -1,5 +1,5 @@
 /**
- * TripQuest: live data tests.
+ * WayFold: live data tests.
  *
  * Response validation, timeouts and cancellation, caching, and the offline fallback.
  */

@@ -1,5 +1,5 @@
 /**
- * TripQuest: account tests.
+ * WayFold: account tests.
  *
  * Registration, password hashing, sign-in, sessions, sign-out, and per-owner workspaces.
  */
@@ -54,7 +54,7 @@ test("registration normalizes identity, salts password hashes and never persists
   );
   assert.equal(one.name, "NM");
   assert.equal(one.email, "nm@example.com");
-  const raw = localStorage.getItem("tripquest:accounts:v1")!;
+  const raw = localStorage.getItem("wayfold:accounts:v1")!;
   assert.equal(raw.includes("unique-pass-123"), false);
   const records = JSON.parse(raw);
   assert.notEqual(records[0].salt, records[1].salt);
@@ -77,7 +77,7 @@ test("overlapping registrations do not overwrite a completed account in the same
     registerAccount("B", "b@example.com", "test-pass-123"),
   ]);
   assert.equal(
-    JSON.parse(localStorage.getItem("tripquest:accounts:v1")!).length,
+    JSON.parse(localStorage.getItem("wayfold:accounts:v1")!).length,
     2,
   );
   assert.notEqual(a.id, b.id);
@@ -87,15 +87,15 @@ test("sessions expire, logout removes session records and preserves saved plans"
   const a = await registerAccount("NM", "nm@example.com", "test-pass-123");
   rememberIdentity(a, false);
   assert.equal(currentIdentity()?.id, a.id);
-  assert.equal(localStorage.getItem("tripquest:session:v1"), null);
-  const s = JSON.parse(sessionStorage.getItem("tripquest:session:v1")!);
+  assert.equal(localStorage.getItem("wayfold:session:v1"), null);
+  const s = JSON.parse(sessionStorage.getItem("wayfold:session:v1")!);
   sessionStorage.setItem(
-    "tripquest:session:v1",
+    "wayfold:session:v1",
     JSON.stringify({ ...s, expires: Date.now() - 1 }),
   );
   assert.equal(currentIdentity(), null);
   rememberIdentity(a, true);
-  assert.ok(localStorage.getItem("tripquest:session:v1"));
+  assert.ok(localStorage.getItem("wayfold:session:v1"));
   scopedStorage(a.id).setItem(STORAGE_KEY, "plans");
   signOut();
   assert.equal(currentIdentity(), null);
@@ -123,7 +123,7 @@ test("a session expiring at this exact millisecond is already expired", () => {
     vi.useRealTimers();
   });
   sessionStorage.setItem(
-    "tripquest:session:v1",
+    "wayfold:session:v1",
     JSON.stringify({ id: "guest", expires: 1000 }),
   );
   assert.equal(currentIdentity(), null);

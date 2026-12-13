@@ -1,5 +1,5 @@
 /**
- * TripQuest: account dialog.
+ * WayFold: account dialog.
  *
  * The entry dialog: sign in, register, or continue as a guest. Closing it never chooses for the
  * user.
@@ -31,9 +31,9 @@ export function showAccountDialog(
     /* HTML */ `<div class="auth-brand">
         <img
           src="${asset("brand/logo.svg")}"
-          width="230"
+          width="154"
           height="43"
-          alt="TripQuest"
+          alt="WayFold"
         />
       </div>
       <p class="auth-description">

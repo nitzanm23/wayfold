@@ -1,5 +1,5 @@
 /**
- * TripQuest: live data.
+ * WayFold: live data.
  *
  * Destination search and forecasts from Open-Meteo and exchange rates from Frankfurter, with
  * timeouts, cancellation, response validation, and a dated saved copy for offline use.

@@ -1,5 +1,5 @@
 /**
- * TripQuest: photo tests.
+ * WayFold: photo tests.
  *
  * Cover storage in IndexedDB (fake-indexeddb), per-owner cleanup, and photo backups.
  */

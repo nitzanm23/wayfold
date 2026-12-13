@@ -2,14 +2,14 @@
 
 <div align="center">
 
-  <img src="./public/brand/logo.svg" alt="TripQuest logo" width="420" />
+  <img src="./public/brand/logo.svg" alt="WayFold logo" width="420" />
 
-  <h1>🧭 TripQuest</h1>
+  <h1>🧭 WayFold</h1>
 
   <h3>A local-first travel planner for itineraries, budgets, packing lists, and forecasts, built with Vite and TypeScript.</h3>
 
   <p>
-    <a href="https://nitzanm23.github.io/tripquest/">
+    <a href="https://nitzanm23.github.io/wayfold/">
       <img src="https://img.shields.io/badge/🌐_Live_Demo-Visit-4CAF50?style=for-the-badge" alt="Open the live demo" />
     </a>
   </p>
@@ -21,22 +21,22 @@
     <img src="https://img.shields.io/badge/Leaflet-199900?logo=leaflet&logoColor=white" alt="Leaflet" />
     <img src="https://img.shields.io/badge/Zod-3E67B1?logo=zod&logoColor=white" alt="Zod" />
     <img src="https://img.shields.io/badge/Tests-Vitest-6E9F18?logo=vitest&logoColor=white" alt="Tested with Vitest" />
-    <a href="https://github.com/nitzanm23/tripquest/actions/workflows/ci.yml">
-      <img src="https://github.com/nitzanm23/tripquest/actions/workflows/ci.yml/badge.svg" alt="CI status" />
+    <a href="https://github.com/nitzanm23/wayfold/actions/workflows/ci.yml">
+      <img src="https://github.com/nitzanm23/wayfold/actions/workflows/ci.yml/badge.svg" alt="CI status" />
     </a>
   </p>
 
 </div>
 
 <p align="center">
-  <img src="./docs/demo.gif" alt="TripQuest demo on desktop: entering as a guest, the Lisbon sample trip with its forecast, the budget and packing tabs, the dark theme, and the Discover page" width="100%" />
+  <img src="./docs/demo.gif" alt="WayFold demo on desktop: entering as a guest, the Lisbon sample trip with its forecast, the budget and packing tabs, the dark theme, and the Discover page" width="100%" />
 </p>
 
 ---
 
 ## 🎯 Overview
 
-**TripQuest** is a travel planner that runs entirely in the browser. You create a trip, plan each day hour by hour, set a budget and record what you actually paid, pack with a checklist, and check the forecast for your destination, all in one workspace.
+**WayFold** is a travel planner that runs entirely in the browser. You create a trip, plan each day hour by hour, set a budget and record what you actually paid, pack with a checklist, and check the forecast for your destination, all in one workspace.
 
 It is built with a full toolchain: Vite, strict TypeScript, Zod schemas for every piece of saved data, ESLint, Prettier, and 75 automated tests. It installs as an app (PWA) and keeps working offline after the first visit.
 
@@ -77,7 +77,7 @@ It is built with a full toolchain: Vite, strict TypeScript, Zod schemas for ever
 - **Correct dates and times:** Calendar export uses each day's destination timezone and rejects a time that falls in a daylight-saving gap instead of shifting it silently.
 - **Photos without bloat:** Uploaded covers are decoded, resized to 1600 px, re-encoded as WebP, and stored in IndexedDB per owner. Backups include them.
 - **Safe rendering:** Views are template strings, and every user value is escaped before it enters the HTML. Only the Lucide icons in use end up in the bundle.
-- **One origin, many projects:** Storage keys follow the `tripquest:<name>:v1` convention because my projects share one GitHub Pages origin.
+- **One origin, many projects:** Storage keys follow the `wayfold:<name>:v1` convention because my projects share one GitHub Pages origin.
 
 ---
 
@@ -146,7 +146,7 @@ npm test
 ## 📁 Project Structure
 
 ```text
-tripquest/
+wayfold/
 ├── index.html            # app shell: metadata, theme before first paint, #app, dialog, toast
 ├── vite.config.ts        # build, base path (DEPLOY_BASE), and the PWA manifest
 ├── tsconfig.json         # TypeScript projects: tsconfig.app.json (src/) and tsconfig.node.json (tests, scripts, config)
@@ -192,7 +192,7 @@ Then open the address Vite prints (usually `http://localhost:5173`).
 
 ### CI & deployment
 
-Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): `npm run check`, the production build with `DEPLOY_BASE=/tripquest/`, `html-validate` on the built page, and Lighthouse CI, which fails the run if Accessibility, Best Practices, or SEO drop below 95. Pushes to `main` that pass publish that same `dist/` folder to GitHub Pages. Dependabot opens one grouped update a month for minor and patch versions of the npm packages, a separate pull request for each major version, and one grouped update for the workflow's actions. TypeScript and Node types majors are skipped, for the reasons in `dependabot.yml`.
+Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): `npm run check`, the production build with `DEPLOY_BASE=/wayfold/`, `html-validate` on the built page, and Lighthouse CI, which fails the run if Accessibility, Best Practices, or SEO drop below 95. Pushes to `main` that pass publish that same `dist/` folder to GitHub Pages. Dependabot opens one grouped update a month for minor and patch versions of the npm packages, a separate pull request for each major version, and one grouped update for the workflow's actions. TypeScript and Node types majors are skipped, for the reasons in `dependabot.yml`.
 
 ---
 
@@ -200,8 +200,8 @@ Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): `npm run 
 
 <table>
   <tr>
-    <td width="64%" valign="top"><img src="./docs/screenshots/desktop.png" alt="TripQuest planner on desktop: the Lisbon trip, its stats, the itinerary days, and the forecast" width="100%" /></td>
-    <td width="18%" valign="top"><img src="./docs/screenshots/mobile.png" alt="TripQuest planner on mobile with the Lisbon trip hero" width="100%" /></td>
+    <td width="64%" valign="top"><img src="./docs/screenshots/desktop.png" alt="WayFold planner on desktop: the Lisbon trip, its stats, the itinerary days, and the forecast" width="100%" /></td>
+    <td width="18%" valign="top"><img src="./docs/screenshots/mobile.png" alt="WayFold planner on mobile with the Lisbon trip hero" width="100%" /></td>
     <td width="18%" valign="top"><img src="./docs/screenshots/mobile-itinerary.png" alt="The first day's itinerary on mobile" width="100%" /></td>
   </tr>
 </table>
@@ -236,7 +236,7 @@ Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): `npm run 
 
 ## 🙏 Credits & License
 
-- **Artwork:** The logo and app icons are my own design.
+- **Artwork:** The logo, the mark, and the app icons are my own design.
 - **Photos:** The eight destination covers are from [Unsplash](https://unsplash.com/license) and were converted to WebP. Their sources are listed in [`public/image-sources.json`](public/image-sources.json) and in the app's About dialog.
 - **Data:** Forecasts and city search by [Open-Meteo](https://open-meteo.com/) (CC BY 4.0, with location data from [GeoNames](https://www.geonames.org/). Reference exchange rates by [Frankfurter](https://frankfurter.dev/). Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL).
 - **Font, icons & libraries:** Manrope (OFL 1.1, self-hosted with [Fontsource](https://fontsource.org/fonts/manrope)), Lucide (ISC), Leaflet (BSD-2-Clause), Zod (MIT).

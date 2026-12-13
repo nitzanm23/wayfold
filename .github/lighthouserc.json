@@ -3,7 +3,7 @@
     "collect": {
       "startServerCommand": "npx vite preview --port 4173 --strictPort",
       "startServerReadyPattern": "Local",
-      "url": ["http://localhost:4173/tripquest/"],
+      "url": ["http://localhost:4173/wayfold/"],
       "numberOfRuns": 3
     },
     "assert": {

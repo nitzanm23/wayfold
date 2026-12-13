@@ -1,5 +1,5 @@
 /**
- * TripQuest: formatting.
+ * WayFold: formatting.
  *
  * HTML escaping, money and date formatting, JSON downloads, and asset URLs that follow the deploy
  * base path.
@@ -70,7 +70,7 @@ export function downloadJSON(value: unknown, name: string): void {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-/** A public asset URL that follows the deploy base path (such as /tripquest/). */
+/** A public asset URL that follows the deploy base path (such as /wayfold/). */
 export function asset(path: string): string {
   return import.meta.env.BASE_URL + path.replace(/^\//, "");
 }

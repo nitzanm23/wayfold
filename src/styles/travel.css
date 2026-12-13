@@ -1,5 +1,5 @@
 /**
- * TripQuest: travel features.
+ * WayFold: travel features.
  *
  * Brand wordmark, account dialog, routes, activity ordering, expenses, maps, and install help.
  */
@@ -7,7 +7,7 @@
 /* ========== BRAND ========== */
 .brand-full {
   display: block;
-  width: 180px;
+  width: 132px;
   height: 37px;
   background: url("/brand/logo.svg") left center / contain no-repeat;
 }

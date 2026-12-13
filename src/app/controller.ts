@@ -1,5 +1,5 @@
 /**
- * TripQuest: app controller.
+ * WayFold: app controller.
  *
  * Owns the workspace state and every user action: entry and accounts, trips, activities, budgets,
  * packing, notes, maps, backups, and the PWA. A change is made on a copy and saved first. The
@@ -221,8 +221,8 @@ export function startApp(): void {
       root.innerHTML = /* HTML */ `<main class="welcome-screen">
         <img
           src="${asset("brand/logo.svg")}"
-          alt="TripQuest"
-          width="300"
+          alt="WayFold"
+          width="200"
           height="56"
         />
         <h1>Make room for adventure.</h1>
@@ -231,7 +231,7 @@ export function startApp(): void {
           Choose how to continue
         </button>
       </main>`;
-      document.title = "Welcome | TripQuest";
+      document.title = "Welcome | WayFold";
       history.replaceState(null, "", location.pathname + location.search);
       document.body.style.overflow = "";
       return;
@@ -249,8 +249,8 @@ export function startApp(): void {
     history.replaceState(null, "", "#" + params);
     document.title =
       state.view === "planner" && trip
-        ? `${trip.destination.name} | TripQuest`
-        : "TripQuest | Make Room for Adventure";
+        ? `${trip.destination.name} | WayFold`
+        : "WayFold | Make Room for Adventure";
     root.innerHTML = renderWorkspace(state);
     tools.mount(root);
     document.body.style.overflow = state.mobileMenu ? "hidden" : "";
@@ -337,7 +337,7 @@ export function startApp(): void {
         );
         const link = document.createElement("a");
         link.href = url;
-        link.download = "tripquest-saved-data-for-repair.json";
+        link.download = "wayfold-saved-data-for-repair.json";
         link.click();
         setTimeout(() => URL.revokeObjectURL(url), 1000);
         notify(
@@ -369,7 +369,7 @@ export function startApp(): void {
           throw new Error(
             "This backup is too large. Remove some personal covers before exporting.",
           );
-        downloadJSON(bundle, "tripquest-backup.json");
+        downloadJSON(bundle, "wayfold-backup.json");
         notify(
           "Trips, preferences and personal photos exported. Passwords are not included.",
         );
@@ -398,7 +398,7 @@ export function startApp(): void {
       );
       const link = document.createElement("a");
       link.href = url;
-      link.download = "tripquest-itinerary.ics";
+      link.download = "wayfold-itinerary.ics";
       link.click();
       setTimeout(() => URL.revokeObjectURL(url), 1000);
       notify(
@@ -1241,13 +1241,13 @@ export function startApp(): void {
   function showAbout(): void {
     openDialog(
       "Made for the journey.",
-      "TRIPQUEST · VERSION 1.0.0",
+      "WAYFOLD · VERSION 1.0.0",
       /* HTML */ `<div class="about-content">
         <img
           src="${asset("")}brand/logo.svg"
-          width="245"
+          width="196"
           height="55"
-          alt="TripQuest"
+          alt="WayFold"
         />
         <p>
           A portfolio demonstration built by

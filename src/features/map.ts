@@ -1,5 +1,5 @@
 /**
- * TripQuest: maps.
+ * WayFold: maps.
  *
  * Leaflet maps of the trip's cities and activities, and the pin picker in the activity form. Map
  * tiles load only while a map is open and are never cached offline.

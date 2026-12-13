@@ -1,6 +1,6 @@
 // @vitest-environment happy-dom
 /**
- * TripQuest: app tests.
+ * WayFold: app tests.
  *
  * The real page in a simulated browser (happy-dom): the entry dialog, the guest workspace, the
  * planner and its tabs, completing an activity, packing, navigation, and saving between visits.
@@ -42,9 +42,7 @@ async function enterAsGuest() {
 }
 
 const saved = () =>
-  JSON.parse(
-    localStorage.getItem("tripquest:user:guest:workspace:v1") ?? "null",
-  );
+  JSON.parse(localStorage.getItem("wayfold:user:guest:workspace:v1") ?? "null");
 
 beforeEach(async () => {
   localStorage.clear();
@@ -70,7 +68,7 @@ test("a guest starts with the Lisbon sample trip and its countdown", async () =>
     document.querySelector(".hero-status")!.textContent!,
     /Starts in \d+ days|Starts tomorrow|Day \d+ of \d+|Trip completed/,
   );
-  assert.match(document.title, /Lisbon \| TripQuest/);
+  assert.match(document.title, /Lisbon \| WayFold/);
 });
 
 test("the tabs switch between itinerary, budget, and packing", async () => {

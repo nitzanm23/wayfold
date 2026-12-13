@@ -2,7 +2,7 @@
 /// <reference types="vite-plugin-pwa/client" />
 
 /**
- * TripQuest: type declarations.
+ * WayFold: type declarations.
  *
  * Vite and PWA client types, plus the install prompt event that TypeScript does not ship.
  */

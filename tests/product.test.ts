@@ -1,5 +1,5 @@
 /**
- * TripQuest: product rule tests.
+ * WayFold: product rule tests.
  *
  * Multi-city routes, currency locks, activity order, imports, invalid saved data, and resets.
  */

@@ -1,5 +1,5 @@
 /**
- * TripQuest: theme.
+ * WayFold: theme.
  *
  * Applies the light, dark, or system theme and remembers the choice.
  */

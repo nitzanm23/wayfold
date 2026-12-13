@@ -1,5 +1,5 @@
 /**
- * TripQuest: calendar tests.
+ * WayFold: calendar tests.
  *
  * Timezones, daylight-saving gaps, and .ics escaping and line folding.
  */

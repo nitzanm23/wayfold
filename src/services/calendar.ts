@@ -1,5 +1,5 @@
 /**
- * TripQuest: calendar export.
+ * WayFold: calendar export.
  *
  * Builds an .ics file of the itinerary in each day's destination timezone, and rejects times that
  * fall in a daylight-saving gap.
@@ -74,7 +74,7 @@ export function calendarFor(trip: Trip, now = new Date()): string {
   const lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//NM Dev//TripQuest//EN",
+    "PRODID:-//NM Dev//WayFold//EN",
     "CALSCALE:GREGORIAN",
     `X-WR-CALNAME:${icsText(trip.name)}`,
   ];
@@ -85,7 +85,7 @@ export function calendarFor(trip: Trip, now = new Date()): string {
       : `${a.date.replaceAll("-", "")}T${a.time.replace(":", "")}00`;
     lines.push(
       "BEGIN:VEVENT",
-      `UID:${encodeURIComponent(trip.id)}.${encodeURIComponent(a.id)}@tripquest`,
+      `UID:${encodeURIComponent(trip.id)}.${encodeURIComponent(a.id)}@wayfold`,
       `DTSTAMP:${stamp(now)}`,
       `DTSTART:${start}`,
       `SUMMARY:${icsText(a.title)}`,

@@ -1,5 +1,5 @@
 /**
- * TripQuest: travel tool tests.
+ * WayFold: travel tool tests.
  *
  * Expenses, route stops, activity moves, and duplicated trips.
  */

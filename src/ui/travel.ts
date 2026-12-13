@@ -1,5 +1,5 @@
 /**
- * TripQuest: travel views.
+ * WayFold: travel views.
  *
  * Markup for routes, expenses, activity ordering controls, and the map tab.
  */

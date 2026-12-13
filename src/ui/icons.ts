@@ -1,5 +1,5 @@
 /**
- * TripQuest: icons.
+ * WayFold: icons.
  *
  * The Lucide icons the app uses, rendered as inline SVG. Only these icons end up in the bundle.
  */

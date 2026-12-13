@@ -1,5 +1,5 @@
 /**
- * TripQuest: install and offline.
+ * WayFold: install and offline.
  *
  * Registers the service worker, asks before applying an update, and shows install help for each
  * browser.
@@ -32,14 +32,14 @@ export function setupPWA(callback: typeof notify): void {
   window.addEventListener("appinstalled", () => {
     installEvent = null;
     refreshInstallLabel();
-    notify("TripQuest is ready for the road. App installed.");
+    notify("WayFold is ready for the road. App installed.");
   });
 
   if (import.meta.env.PROD) {
     const update = registerSW({
       onNeedRefresh() {
         notify(
-          "A fresh version of TripQuest is ready. Save any edits before updating.",
+          "A fresh version of WayFold is ready. Save any edits before updating.",
           {
             label: "Update",
             run: () => {
@@ -49,8 +49,8 @@ export function setupPWA(callback: typeof notify): void {
                 return;
               }
               confirmDialog(
-                "Update TripQuest now?",
-                "TripQuest reloads to update. Save any unsaved notes or form edits first.",
+                "Update WayFold now?",
+                "WayFold reloads to update. Save any unsaved notes or form edits first.",
                 "Update now",
                 () => void update(true),
               );
@@ -130,11 +130,11 @@ export async function installApp(): Promise<void> {
       : [
           "Open this site directly in Chrome or Edge.",
           "Look for the install icon in the address bar, or open the browser menu and find Install app or Install this site as an app.",
-          "Confirm Install. TripQuest opens in its own window and gets a shortcut on your device.",
+          "Confirm Install. WayFold opens in its own window and gets a shortcut on your device.",
         ];
   openDialog(
     "Take your plans with you.",
-    "INSTALL TRIPQUEST",
+    "INSTALL WAYFOLD",
     /* HTML */ `<p class="dialog-copy">
         Installation adds a shortcut and an app-style window. It does not create
         a server account or move your saved trips to another device.
@@ -146,7 +146,7 @@ export async function installApp(): Promise<void> {
         No install option? Use a normal browser window, allow the page to finish
         loading online, and try your browser menu. Browser version, device and
         this private site's sign-in gate can affect availability. A shortcut is
-        optional; TripQuest also works in a browser tab.
+        optional; WayFold also works in a browser tab.
       </div>
       <p class="dialog-copy">
         Offline use becomes available after the app reports that it is ready.

@@ -1,8 +1,8 @@
 /**
- * TripQuest: Vite config.
+ * WayFold: Vite config.
  *
  * Build settings and the PWA: manifest, icons, and the precached app shell. DEPLOY_BASE sets the
- * base path, such as /tripquest/ on GitHub Pages.
+ * base path, such as /wayfold/ on GitHub Pages.
  */
 
 import { defineConfig } from "vitest/config";
@@ -23,8 +23,8 @@ export default defineConfig({
       ],
       manifest: {
         id: "./",
-        name: "TripQuest - Your travel workspace",
-        short_name: "TripQuest",
+        name: "WayFold - Your travel workspace",
+        short_name: "WayFold",
         description:
           "Make room for adventure. Your itinerary, budget, packing list and forecast in one thoughtful workspace.",
         theme_color: "#2563eb",

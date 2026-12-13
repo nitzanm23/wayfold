@@ -1,5 +1,5 @@
 /**
- * TripQuest: build check.
+ * WayFold: build check.
  *
  * Runs after "vite build" (npm run build) and fails the build if the app shell, brand assets,
  * destination photos, font, manifest, or service worker are missing from dist/.
