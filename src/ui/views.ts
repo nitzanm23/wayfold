@@ -223,26 +223,18 @@ export function renderWorkspace(s: ViewState): string {
       <main id="main" tabindex="-1">
         ${s.storageError ? /* HTML */ `<div class="notice warning">${icon("info")}<span>${e(s.storageError)}</span><button class="text-button" data-action="recover">Recovery options</button></div>` : ""}${s.view === "planner" && t ? planner(s, t) : s.view === "discover" ? discover() : tripGrid(s)}
         <footer>
-          <div class="footer-brand">
-            <img
-              src="${asset("")}brand/mark.svg"
-              width="18"
-              height="18"
-              alt=""
-            />
-            <div>
-              <p>Travel planner · Portfolio demonstration</p>
-              <p>
-                &copy; ${new Date().getFullYear()} WayFold. Built by
-                <a
-                  class="footer-credit"
-                  href="https://nm-dev.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >${icon("code")}&nbsp;NM Dev.</a
-                >
-              </p>
-            </div>
+          <div class="footer-credits">
+            <p>Travel planner · Portfolio demonstration</p>
+            <p>
+              &copy; ${new Date().getFullYear()} WayFold. Built by
+              <a
+                class="footer-credit"
+                href="https://nm-dev.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                >${icon("code")}&nbsp;NM Dev.</a
+              >
+            </p>
           </div>
           <div class="footer-actions">
             <button data-action="about" class="text-button">
