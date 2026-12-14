@@ -32,7 +32,7 @@
 </div>
 
 <p align="center">
-  <img src="./docs/demo.gif" alt="WayFold demo on desktop: entering as a guest, the Lisbon sample trip with its forecast, the budget and packing tabs, the dark theme, and the Discover page" width="100%" />
+  <img src="./docs/demo.gif" alt="WayFold demo on desktop: entering as a guest, the Lisbon sample trip with its forecast, the budget and packing tabs, the dark theme, and the Discover page" width="640" />
 </p>
 
 ---
