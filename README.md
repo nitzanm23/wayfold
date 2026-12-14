@@ -2,7 +2,10 @@
 
 <div align="center">
 
-  <img src="./public/brand/logo.svg" alt="WayFold logo" width="420" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./public/brand/logo-dark.svg" />
+    <img src="./public/brand/logo.svg" alt="WayFold logo" width="420" />
+  </picture>
 
   <h1>🧭 WayFold</h1>
 
