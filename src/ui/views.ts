@@ -224,6 +224,7 @@ export function renderWorkspace(s: ViewState): string {
         ${s.storageError ? /* HTML */ `<div class="notice warning">${icon("info")}<span>${e(s.storageError)}</span><button class="text-button" data-action="recover">Recovery options</button></div>` : ""}${s.view === "planner" && t ? planner(s, t) : s.view === "discover" ? discover() : tripGrid(s)}
         <footer>
           <div class="footer-credits">
+            <span class="footer-logo" aria-hidden="true"></span>
             <p>Travel planner · Portfolio demonstration</p>
             <p>
               &copy; ${new Date().getFullYear()} WayFold. Built by

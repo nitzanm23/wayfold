@@ -5,14 +5,16 @@
  */
 
 /* ========== BRAND ========== */
-.brand-full {
+.brand-full,
+.footer-logo {
   display: block;
   width: 132px;
   height: 37px;
   background: url("/brand/logo.svg") left center / contain no-repeat;
 }
 
-:root[data-theme="dark"] .brand-full {
+:root[data-theme="dark"] .brand-full,
+:root[data-theme="dark"] .footer-logo {
   background-image: url("/brand/logo-dark.svg");
 }
 

@@ -1316,6 +1316,10 @@
     text-align: center;
   }
 
+  .footer-credits .footer-logo {
+    margin-inline: auto;
+  }
+
   footer .text-button {
     font-size: 0.75rem;
   }

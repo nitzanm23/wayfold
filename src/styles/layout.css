@@ -640,6 +640,15 @@ footer {
   margin: 0;
 }
 
+/* The logo above the credit lines, smaller and quieter than the sidebar's (travel.css
+   swaps it for the dark theme) */
+.footer-credits .footer-logo {
+  width: 96px;
+  height: 27px;
+  margin-bottom: 6px;
+  opacity: 0.9;
+}
+
 .footer-actions {
   display: flex;
   gap: 20px;
