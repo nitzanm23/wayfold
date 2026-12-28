@@ -4,10 +4,12 @@
  * A clean printed itinerary: the workspace is hidden and every day is listed.
  */
 
+/* ========== ON SCREEN ========== */
 .print-itinerary {
   display: none;
 }
 
+/* ========== PRINTED PAGE ========== */
 @media print {
   :root,
   :root[data-theme="dark"] {
@@ -115,6 +117,7 @@
   }
 }
 
+/* ========== PRINTED ITINERARY ========== */
 @media print {
   .planner-grid {
     display: none !important;

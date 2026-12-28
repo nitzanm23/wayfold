@@ -482,7 +482,7 @@ h1 > span {
   height: 14px;
 }
 
-/* Countdown or "Day 2 of 4", set apart from the plain facts beside it */
+/* Countdown or "Day 2 of 4", set apart from the plain facts beside it. */
 .hero-meta > .hero-status {
   padding: 5px 11px;
   border: 1px solid rgb(255 255 255 / 28%);
@@ -641,7 +641,7 @@ footer {
 }
 
 /* The logo above the credit lines, smaller and quieter than the sidebar's (travel.css
-   swaps it for the dark theme) */
+   swaps it for the dark theme). */
 .footer-credits .footer-logo {
   width: 96px;
   height: 27px;

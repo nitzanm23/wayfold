@@ -43,7 +43,7 @@ export function setupPWA(callback: typeof notify): void {
           {
             label: "Update",
             run: () => {
-              // The update reloads the page, and the shared dialog may hold an unsaved form
+              // The update reloads the page, and the shared dialog may hold an unsaved form.
               if (document.querySelector("dialog[open]")) {
                 notify("Close the open form first, then choose Update again.");
                 return;

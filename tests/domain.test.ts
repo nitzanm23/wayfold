@@ -153,6 +153,6 @@ test("trip status counts down, then counts the days of the trip", () => {
   assert.equal(tripStatus(trip, "2026-12-03"), "Day 1 of 4");
   assert.equal(tripStatus(trip, "2026-12-06"), "Day 4 of 4");
   assert.equal(tripStatus(trip, "2026-12-07"), "Trip completed");
-  // Daylight-saving changes do not shift the count
+  // Daylight-saving changes do not shift the count.
   assert.equal(daysBetween("2026-03-28", "2026-03-30"), 2);
 });

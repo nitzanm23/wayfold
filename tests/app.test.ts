@@ -47,7 +47,7 @@ const saved = () =>
 beforeEach(async () => {
   localStorage.clear();
   sessionStorage.clear();
-  // The forecast and rates are not part of these tests: every request fails as if offline
+  // The forecast and rates are not part of these tests: every request fails as if offline.
   vi.spyOn(globalThis, "fetch").mockRejectedValue(
     new TypeError("Failed to fetch"),
   );

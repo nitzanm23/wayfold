@@ -55,20 +55,20 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ["**/*.{js,css,html,svg,png,webp,woff2,ico}"],
-        // Only the Latin font files are needed offline. Other scripts fall back to system fonts
+        // Only the Latin font files are needed offline. Other scripts fall back to system fonts.
         globIgnores: [
           "**/*-{cyrillic,cyrillic-ext,greek,latin-ext,vietnamese}-*.woff2",
         ],
         maximumFileSizeToCacheInBytes: 2 * 1024 * 1024,
         navigateFallback: "index.html",
-        // Files opened directly, such as sitemap.xml, come from the server, not the app shell
+        // Files opened directly, such as sitemap.xml, come from the server, not the app shell.
         navigateFallbackDenylist: [/\/[^/?]+\.[^/?]+$/],
         cleanupOutdatedCaches: true,
       },
     }),
   ],
   build: { target: "es2022", sourcemap: false },
-  // Vitest reads this file too. App tests opt into a simulated browser per file
+  // Vitest reads this file too. App tests opt into a simulated browser per file.
   test: {
     include: ["tests/**/*.test.ts"],
     environment: "node",

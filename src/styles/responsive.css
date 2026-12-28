@@ -4,6 +4,7 @@
  * Layout changes for tablets and phones, including the navigation drawer.
  */
 
+/* ========== 1550PX AND WIDER ========== */
 @media (min-width: 1550px) {
   :root {
     --sidebar-width: 265px;
@@ -53,6 +54,7 @@
   }
 }
 
+/* ========== UP TO 1200PX ========== */
 @media (max-width: 1200px) {
   :root {
     --sidebar-width: 220px;
@@ -213,6 +215,7 @@
   }
 }
 
+/* ========== UP TO 1000PX ========== */
 @media (max-width: 1000px) {
   :root {
     --sidebar-width: 195px;
@@ -401,6 +404,7 @@
   }
 }
 
+/* ========== UP TO 760PX ========== */
 @media (max-width: 760px) {
   :root {
     --sidebar-width: 0px;
@@ -706,6 +710,7 @@
   }
 }
 
+/* ========== UP TO 500PX ========== */
 @media (max-width: 500px) {
   .topbar {
     padding: 0 17px;
@@ -1427,6 +1432,7 @@
   }
 }
 
+/* ========== REDUCED MOTION ========== */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

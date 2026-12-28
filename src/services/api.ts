@@ -44,7 +44,7 @@ export async function getJSON(
     try {
       response = await fetch(url, { signal: controller.signal });
     } catch (error) {
-      // fetch() rejects with a bare TypeError ("Failed to fetch") when the network is down
+      // fetch() rejects with a bare TypeError ("Failed to fetch") when the network is down.
       if (error instanceof TypeError && !controller.signal.aborted)
         throw new Error(
           "The service could not be reached. Check your connection and try again.",
