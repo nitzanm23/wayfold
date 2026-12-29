@@ -26,7 +26,7 @@ export default defineConfig({
         name: "WayFold - Your travel workspace",
         short_name: "WayFold",
         description:
-          "Make room for adventure. Your itinerary, budget, packing list and forecast in one thoughtful workspace.",
+          "Make room for adventure. Your itinerary, budget, packing list, and forecast in one thoughtful workspace.",
         theme_color: "#2563eb",
         background_color: "#f6f8fc",
         display: "standalone",

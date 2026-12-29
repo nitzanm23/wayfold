@@ -371,7 +371,7 @@ export function startApp(): void {
           );
         downloadJSON(bundle, "wayfold-backup.json");
         notify(
-          "Trips, preferences and personal photos exported. Passwords are not included.",
+          "Trips, preferences, and personal photos exported. Passwords are not included.",
         );
       })
       .catch((error) =>

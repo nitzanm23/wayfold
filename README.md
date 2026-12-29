@@ -165,7 +165,7 @@ wayfold/
 ├── tests/                # Vitest suites, including app tests in a simulated browser
 ├── scripts/              # verify-build.mjs: checks dist/ after every build
 ├── docs/                 # README screenshots, demo GIF, signatures
-└── .github/              # CI workflow, Dependabot, html-validate and Lighthouse settings
+└── .github/              # CI workflow, Dependabot, html-validate, and Lighthouse settings
 ```
 
 ---

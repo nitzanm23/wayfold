@@ -86,5 +86,5 @@ assert.ok(
 );
 
 console.log(
-  "Build verified: application shell, brand assets, destination photos, font, manifest and service worker.",
+  "Build verified: application shell, brand assets, destination photos, font, manifest, and service worker.",
 );

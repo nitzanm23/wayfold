@@ -72,7 +72,7 @@ export async function preparePhoto(file: Blob): Promise<Blob> {
     !["image/jpeg", "image/png", "image/webp"].includes(file.type) ||
     file.size > 10 * 1024 * 1024
   )
-    throw new Error("Choose a JPEG, PNG or WebP image under 10 MB.");
+    throw new Error("Choose a JPEG, PNG, or WebP image under 10 MB.");
   const bitmap = await createImageBitmap(file);
   try {
     if (bitmap.width * bitmap.height > 40000000)
@@ -94,7 +94,7 @@ export async function preparePhoto(file: Blob): Promise<Blob> {
     );
     if (blob.type !== "image/webp")
       throw new Error(
-        "This browser cannot encode WebP photos. Try a current version of Chrome, Edge, Firefox or Safari.",
+        "This browser cannot encode WebP photos. Try a current version of Chrome, Edge, Firefox, or Safari.",
       );
     if (blob.size > 1000000)
       throw new Error("This image is too detailed. Choose a smaller photo.");
