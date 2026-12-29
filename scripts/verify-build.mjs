@@ -2,10 +2,12 @@
  * WayFold: build check.
  *
  * Runs after "vite build" (npm run build) and fails the build if the app shell, brand assets,
- * destination photos, font, manifest, or service worker are missing from dist/.
+ * destination photos, font, manifest, or service worker are missing from dist/, or if the
+ * Content-Security-Policy would block the page's own inline script.
  */
 
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 
 /** @typedef {{ purpose?: string }} ManifestIcon */
@@ -53,6 +55,23 @@ assert.ok(
   "index.html lost its manifest link",
 );
 
+// --- Content-Security-Policy ---
+// Every inline script must be allowed by its hash, and no inline script may run without one.
+const policy = html.match(
+  /http-equiv="Content-Security-Policy" content="([^"]+)"/,
+)?.[1];
+assert.ok(policy, "index.html lost its Content-Security-Policy");
+assert.doesNotMatch(policy, /'unsafe-eval'|script-src[^;]*'unsafe-inline'/);
+for (const [, code] of html.matchAll(/<script>([\s\S]*?)<\/script>/g)) {
+  const hash = createHash("sha256")
+    .update(code ?? "")
+    .digest("base64");
+  assert.ok(
+    policy.includes(`'sha256-${hash}'`),
+    "The Content-Security-Policy does not allow an inline script",
+  );
+}
+
 // --- Service worker ---
 // The app shell answers page addresses only. Files like sitemap.xml must come from the server.
 assert.ok(
@@ -86,5 +105,5 @@ assert.ok(
 );
 
 console.log(
-  "Build verified: application shell, brand assets, destination photos, font, manifest, and service worker.",
+  "Build verified: application shell, Content-Security-Policy, brand assets, destination photos, font, manifest, and service worker.",
 );

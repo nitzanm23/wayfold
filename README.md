@@ -80,6 +80,7 @@ It is built with a full toolchain: Vite, strict TypeScript, Zod schemas for ever
 - **Correct dates and times:** Calendar export uses each day's destination timezone and rejects a time that falls in a daylight-saving gap instead of shifting it silently.
 - **Photos without bloat:** Uploaded covers are decoded, resized to 1600 px, re-encoded as WebP, and stored in IndexedDB per owner. Backups include them.
 - **Safe rendering:** Views are template strings, and every user value is escaped before it enters the HTML. Only the Lucide icons in use end up in the bundle.
+- **A Content-Security-Policy:** The built page loads scripts only from the site and talks only to the forecast, places, rates, and map services it uses, so even a value that slipped past the escaping could not run as code. Vite adds the policy at build time, with the hash of the one inline script, and the build check fails if they ever disagree.
 - **One origin, many projects:** Storage keys follow the `wayfold:<name>:v1` convention because my projects share one GitHub Pages origin.
 
 ---
