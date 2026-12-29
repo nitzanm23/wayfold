@@ -88,7 +88,7 @@ It is built with a full toolchain: Vite, strict TypeScript, Zod schemas for ever
 
 ```mermaid
 flowchart LR
-    main["main.ts"] --> controller["app/controller.ts<br/>state and user actions"]
+    main["main.ts"] --> controller["app/*<br/>controller, dialogs, events"]
     controller --> ui["ui/*<br/>views, dialogs, formatting"]
     controller --> features["features/*<br/>maps, accounts UI, PWA, theme"]
     controller --> services["services/*<br/>storage, accounts, photos, APIs, calendar"]
@@ -102,7 +102,7 @@ flowchart LR
 | `services/` | Browser storage, local accounts, IndexedDB photos, live data, calendar export                |       No        |
 | `ui/`       | HTML for every view and dialog, escaping, formatting, and icons                              |       Yes       |
 | `features/` | Maps, the account dialog, destination search, travel tools, theme, and PWA                   |       Yes       |
-| `app/`      | Workspace state and every user action, saved before the screen updates                       |       Yes       |
+| `app/`      | The controller with the state and session, and one module per dialog, backups, and events    |       Yes       |
 
 ---
 
@@ -155,10 +155,10 @@ wayfold/
 ├── tsconfig.json         # TypeScript projects: tsconfig.app.json (src/) and tsconfig.node.json (tests, scripts, config)
 ├── src/
 │   ├── main.ts           # entry point
-│   ├── app/              # controller: workspace state and every user action
+│   ├── app/              # controller (state, saving, accounts), its dialogs, backups, converter, events
 │   ├── core/             # Zod models, destinations and the sample trip, storage keys
 │   ├── services/         # storage, accounts, photos (IndexedDB), live data, calendar
-│   ├── features/         # maps, account dialog, destination search, travel tools, theme, PWA
+│   ├── features/         # maps, account dialog, destination search, travel tools (dialogs in travel/), theme, PWA
 │   ├── ui/               # views, dialogs, travel views, formatting, icons
 │   └── styles/           # tokens, layout, components, dialogs, travel, responsive, print
 ├── public/               # logo, icons, destination photos, sitemap, social preview
