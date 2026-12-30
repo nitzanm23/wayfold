@@ -56,7 +56,6 @@ export function createTravelTools(ctx: TravelContext) {
     }
   }
 
-  // --- Dialogs ---
   // --- Actions ---
   /**
    * Runs a travel-tool action from the controller. Returns false if the action is not one of them.

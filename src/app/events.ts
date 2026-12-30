@@ -21,7 +21,7 @@ import { resetLocal, showProfile } from "./profile";
 import { showTripEditor } from "./trip-editor";
 import { tripOptions } from "./trip-options";
 
-/** What the events reach besides the app: the travel tools, the backup file input, the converter. */
+/** What the events need besides the app: travel tools, the backup file input, and the converter. */
 interface Helpers {
   tools: ReturnType<typeof createTravelTools>;
   fileInput: HTMLInputElement;
