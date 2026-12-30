@@ -41,7 +41,7 @@ beforeEach(() => {
   });
 });
 
-test("registration normalizes identity, salts password hashes and never persists plaintext", async () => {
+test("registration normalizes identity, salts password hashes, and never persists plaintext", async () => {
   const one = await registerAccount(
     " NM ",
     " NM@example.com ",

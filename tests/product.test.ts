@@ -80,7 +80,7 @@ test("duplicating the primary city by identity or normalized name is rejected", 
   rejects(t, /already the primary/);
 });
 
-test("destination ranges reject duplicate dates, touching inclusive endpoints, backwards ranges and outside dates", () => {
+test("destination ranges reject duplicate dates, touching inclusive endpoints, backwards ranges, and outside dates", () => {
   const t = sample();
   for (const stops of [
     [stop(t, 1, 2), stop(t, 1, 2, "paris")],

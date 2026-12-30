@@ -31,7 +31,7 @@ test("calendar arithmetic crosses leap days and year boundaries", () => {
   ]);
 });
 
-test("ranges reject reversed dates, invalid days and more than 60 days", () => {
+test("ranges reject reversed dates, invalid days, and more than 60 days", () => {
   for (const [start, end] of [
     ["2026-12-05", "2026-12-01"],
     ["2026-02-30", "2026-03-01"],
@@ -82,7 +82,7 @@ test("trip schema rejects malformed data and coordinates", () => {
     assert.equal(tripSchema.safeParse(bad).success, false);
 });
 
-test("activity schema rejects invalid time, negative cost and unknown categories", () => {
+test("activity schema rejects invalid time, negative cost, and unknown categories", () => {
   const a = sample().activities[0]!;
   for (const bad of [
     { ...a, time: "25:99" },
