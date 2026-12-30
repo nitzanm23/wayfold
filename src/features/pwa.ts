@@ -150,7 +150,7 @@ export async function installApp(): Promise<void> {
       </div>
       <p class="dialog-copy">
         Offline use becomes available after the app reports that it is ready.
-        New forecasts, currency rates and map tiles still require internet.
+        New forecasts, currency rates, and map tiles still require internet.
         Export a backup before clearing browser data.
       </p>`,
   );

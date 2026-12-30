@@ -24,8 +24,8 @@ export function openCoverDialog(ctx: TravelContext) {
           required
       /></label>
       <p class="form-hint">
-        JPEG, PNG or WebP, up to 10 MB and 40 megapixels. Images are resized and
-        stored on this device in IndexedDB.
+        JPEG, PNG, or WebP, up to 10 MB and 40 megapixels. Images are resized
+        and stored on this device in IndexedDB.
       </p>
       <p id="form-error" role="alert" tabindex="-1" class="form-error"></p>
       <div class="dialog-footer">

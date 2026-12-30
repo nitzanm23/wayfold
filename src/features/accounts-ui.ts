@@ -38,7 +38,7 @@ export function showAccountDialog(
       </div>
       <p class="auth-description">
         Create a local account to keep your trips separate on this browser. No
-        server, email verification or cloud sync.
+        server, email verification, or cloud sync.
       </p>
       <form id="auth-form">
         ${signup ? '<label>Your name<input name="name" autocomplete="name" maxlength="50" required></label>' : ""}<label

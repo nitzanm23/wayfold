@@ -34,11 +34,11 @@ export function showAbout(): void {
       <h3>Your data, your device</h3>
       <p>
         Accounts and passwords are local demonstrations stored in this browser.
-        There is no online app.session.identity verification, analytics or cloud
-        sync. Your itinerary, notes, and profile stay here. Destination searches
-        and coordinates go to Open-Meteo; currency pairs go to Frankfurter.
-        Opening a map requests tiles from OpenStreetMap and exposes the viewed
-        map area to that provider. Export a backup before moving devices.
+        There is no online identity verification, analytics, or cloud sync. Your
+        itinerary, notes, and profile stay here. Destination searches and
+        coordinates go to Open-Meteo; currency pairs go to Frankfurter. Opening
+        a map requests tiles from OpenStreetMap and exposes the viewed map area
+        to that provider. Export a backup before moving devices.
       </p>
       <h3>Data & photography</h3>
       <p>
